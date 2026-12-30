@@ -1,0 +1,1 @@
+Sorry, pichli baar code block render nahi hua tha—yeh raha aapke thesis ke mutabiq poora copy-pasteable README.md code (badges, ASCII pipeline diagram, model tables, 3D reconstruction stage, aur aapki publications ke saath):
